@@ -1,0 +1,330 @@
+ body{
+            background-color: rgb(102, 102, 182);
+        }
+        .first{
+            background-image: url("num.jpg");
+           background-position:  center;
+           background-size: cover;
+            position: relative;
+            
+            border: 2px solid black;
+            border-radius: 10px;
+            height: 455px;
+            width: 70%;
+            margin-left: 25px;
+            margin-top: 25px;
+            z-index: 2;
+           
+        }
+        .one{
+            display: flex;
+        }
+        .circle{
+            height: 30px;
+            width: 30px;
+            border: 2px solid rgb(36, 85, 184);
+            border-radius: 50%;
+            margin-left: 20px;
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .V{
+            margin-left: 5px;
+            margin-right: 0;
+            color: rgb(36, 85, 184);
+        }
+        .ictor{
+            margin-left: -2px;
+            color: white;
+        }
+        .chhtou{
+            height: 24px;
+            width: 24px;
+            border: 2px solid rgb(36, 85, 184);
+            border-radius: 50%;margin-top: -6px;
+            background-color:rgb(36, 85, 184) ;
+           display: flex;
+           justify-content: end;
+           align-items: end;
+        }
+        .heading{
+            margin-left: 20px;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            color: white;
+}
+.heading h1{
+    margin: 0;
+}
+.btn{
+    display: flex;
+    margin-top: 20px;
+}
+.my{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25px;
+    width: 80px;
+    border: 2px solid rgb(103, 159, 243);
+    border-radius: 10px;
+    margin-left: 20px;
+    background-color: rgb(103, 159, 243);
+}
+.hire{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25px;
+    width: 80px;
+    border: 2px solid rgb(103, 159, 243);
+    border-radius: 10px;
+     margin-left: 20px;
+     color: rgb(103, 159, 243);
+}
+.Web{
+    color: rgb(214, 55, 108);
+}
+.line{
+    margin-left: 25px;
+    height: 25px;
+    width: 0;
+    border: 1.5px solid  rgb(24, 67, 124);
+    background-color:  rgb(24, 67, 124);
+    margin-top: 25px;
+}
+.pic {
+    margin-left: 20px;
+    margin-top: 10px;
+    color:   rgb(24, 67, 124);
+}
+.ln{
+    margin-left: 20px;
+    margin-top: 10px;
+     color:  rgb(24, 67, 124);
+}
+.git{
+     margin-left: 20px;
+    margin-top: 10px;
+     color:  rgb(24, 67, 124);
+}
+.second{
+    overflow: hidden;
+     position: relative;
+     background-color: rgb(41, 37, 37);
+   height: 500px;
+   width: 70.8%;
+   border: 2px solid black;
+   margin-left: 180px;
+   border-radius: 10px;
+   margin-top: -280px;
+   display: flex;
+   flex-direction: column;
+   z-index: 1;
+}
+.home{
+    height: 30px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 10px;
+    gap: 15px;
+    color: rgb(111, 109, 109);
+    background-color: black;
+}
+.btn2{
+    display: flex;
+  justify-content: center;
+    align-items: center;
+    height: 25px;
+    width: 80px;
+    border: 2px solid rgb(103, 159, 243);
+    border-radius: 10px;
+    margin-left: 20px;
+    background-color: rgb(103, 159, 243);
+    margin-top: auto;
+    align-self: center; 
+    margin-bottom: 10px;
+}
+.box{
+    background-image: url("photo5.jpg");
+    background-position: right center;
+    background-size: cover;
+    height: 140px;
+    width: 170px;
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 90px;
+    left: 620px;
+    border-radius: 10px;
+    
+}
+.box2{
+     background-image: url("photo6.jpg");
+    background-position: right center;
+    background-size: cover;
+    height: 140px;
+    width: 170px;
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 250px;
+    left: 620px;
+    border-radius: 10px;
+
+}
+.box3{
+     background-image: url("photo2.jpg");
+    background-position: right center;
+    background-size: cover;
+    height: 140px;
+    width: 170px;
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 250px;
+    left: 420px;
+    border-radius: 10px;
+
+}
+.box4{
+     background-image: url("photo3.jpg");
+    background-position: right center;
+    background-size: cover;
+    height: 140px;
+    width: 170px;
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 250px;
+    left: 220px;
+    border-radius: 10px;
+
+}
+.box5{
+     background-image: url("photo4.jpg");
+    background-position: right center;
+    background-size: cover;
+    height: 140px;
+    width: 170px;
+    /* border: 2px solid red; */
+    position: absolute;
+    top: 250px;
+    left: 20px;
+    border-radius: 10px;
+
+}
+.base{
+    height: 30px;
+    border: 2px solid black;
+    display: flex;
+    
+    padding-right: 10px;
+    gap: 15px;
+    color: white;
+    background-color: black;
+}
+
+.mac-buttons {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.mac-buttons span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+   
+    display: inline-block;
+}
+
+.close {
+    background-color: #ff5f57;   
+}
+
+.minimize {
+    background-color: #ffbd2e;   
+}
+
+.maximize {
+    background-color: #28c840;   
+}
+
+.tic{
+    color: rgb(146, 132, 132);
+    margin-left: 8px;
+}
+.tic2{
+    color: rgb(146, 132, 132);
+    margin-left: 8px;
+}
+.tab{
+     color: rgb(146, 132, 132);
+    margin-left: 8px;
+}
+.search{
+    margin-left: 5px;
+    width: 250px;
+    border-radius: 6px;
+    height: 15px;
+    border: 2px solid rgb(92, 94, 94);
+    background-color: rgb(92, 94, 94);
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    font-weight: bold;
+    font-display: block;
+    color: rgb(237, 243, 243);
+    font-size: 12px;
+  
+}
+.arr {
+    margin-left: 95px;
+    color: rgb(92, 94, 94);
+}
+.up {
+    margin-left: 12px;
+    color: rgb(92, 94, 94);
+}
+.plus{
+    font-weight: bolder;
+    margin-left: 12px;
+    text-decoration: double;
+    color: rgb(92, 94, 94);
+}
+.last{
+     margin-left: 12px;
+    color: rgb(92, 94, 94);
+
+}
+.sec{
+     margin-left: 180px;
+    color: rgb(92, 94, 94);
+}
+.rot{
+        color: rgb(149, 161, 161);
+        margin-left:30px ;
+}
+.text{
+margin-left: 8px;
+}
+.lock{
+    margin-left: 25px;
+}
+.hed{
+    color: rgb(241, 237, 237);
+    margin-left: 520px;
+}
+.hed2{
+    color: rgb(241, 237, 237);
+    margin-left: 30px;
+}
+.hed3{
+    color: rgb(241, 237, 237);
+    margin-left: 30px;
+
+}
